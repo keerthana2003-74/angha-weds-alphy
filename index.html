@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <meta name="theme-color" content="#FAF9F5">
+    <title>Anagha &amp; Alphy — Save The Date</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts: Cormorant Garamond, Alex Brush, and Montserrat -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        cream: {
+                            50: '#FAF9F5',
+                            100: '#F3F5F0',
+                            200: '#EAECE4',
+                        },
+                        sage: {
+                            100: '#EBF3EE',
+                            200: '#DCE8E0',
+                            300: '#B8D0C1',
+                            400: '#8EB29C',
+                            500: '#6B8E78',
+                            600: '#4A6B56',
+                        },
+                        charcoal: '#243028',
+                    },
+                    fontFamily: {
+                        serif: ['"Cormorant Garamond"', 'serif'],
+                        script: ['"Alex Brush"', 'cursive'],
+                        sans: ['"Montserrat"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        html {
+            background-color: #FAF9F5;
+            color: #243028;
+            scroll-behavior: smooth;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        body {
+            background-color: #FAF9F5;
+            color: #243028;
+            min-height: 100%;
+            overflow-x: clip;
+        }
+
+        .paper-texture {
+            background-image: radial-gradient(rgba(107, 142, 120, 0.1) 1px, transparent 0);
+            background-size: 20px 20px;
+        }
+
+        .soft-double-frame {
+            box-shadow: 0 0 0 1px #B8D0C1, 0 0 0 5px #FAF9F5, 0 0 0 6px rgba(107, 142, 120, 0.35);
+        }
+
+        /* Hide scrollbars cleanly for mobile swipe gallery */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+
+        /* Smooth Fade-in on Scroll */
+        .reveal {
+            opacity: 0;
+            transform: translateY(16px);
+            transition: opacity 0.65s ease-out, transform 0.65s ease-out;
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        @keyframes gentleBounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(4px); }
+        }
+        .animate-scroll-cue {
+            animation: gentleBounce 2s infinite ease-in-out;
+        }
+    </style>
+</head>
+<body class="font-sans antialiased selection:bg-sage-200 selection:text-charcoal paper-texture">
+
+    <!-- ===================================================================== -->
+    <!-- 1. MOBILE-FIRST HERO: FITS ENTIRELY IN ONE PHONE SCREEN (100SVH)      -->
+    <!-- ===================================================================== -->
+    <header class="relative min-h-[100svh] flex flex-col lg:grid lg:grid-cols-12 overflow-hidden bg-[#FAF9F5]">
+
+        <!-- TOP / LEFT: FULL-BLEED COUPLE PHOTO -->
+        <div class="lg:col-span-6 relative w-full h-[80svh] sm:h-[80svh] lg:h-auto lg:min-h-[100svh] overflow-hidden bg-[#FAF9F5] shrink-0">
+            <!-- REPLACE IMAGE PATH HERE -->
+            <img src="couple.jpeg"
+                 onerror="this.onerror=null; this.src='https://placehold.co/900x1200/FAF9F5/4A6B56?text=Couple+Photo+(couple.jpeg)';"
+                 alt="Anagha and Alphy Portrait"
+                 class="w-full h-full object-cover object-center bg-[#FAF9F5]">
+                
+            <!-- Seamless Cream Blend into Text Below on Mobile -->
+            <div class="lg:hidden absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-cream-50 via-cream-50/80 to-transparent pointer-events-none"></div>
+        </div>
+
+        <!-- BOTTOM / RIGHT: SAVE THE DATE CONTENT -->
+        <div class="lg:col-span-6 flex-1 bg-cream-50 flex flex-col justify-between lg:justify-center items-center text-center px-5 pt-1 pb-5 sm:p-12 lg:p-16 relative z-10 -mt-3 lg:mt-0">
+
+            <div class="my-auto w-full max-w-md mx-auto">
+                <!-- Main Title -->
+                <h1 class="font-serif text-[2.1rem] xs:text-4xl sm:text-5xl lg:text-6xl font-semibold tracking-[0.14em] text-charcoal uppercase leading-none mb-1.5 sm:mb-3">
+                    Save The Date
+                </h1>
+
+                <!-- Subtitle -->
+                <p class="text-[10px] sm:text-xs uppercase tracking-[0.26em] text-sage-500 font-semibold mb-2.5 sm:mb-5">
+                    ENGAGEMENT CEREMONY OF
+                </p>
+
+                <!-- Couple Names -->
+                <div>
+                    <h2 class="font-script text-[2.85rem] sm:text-6xl lg:text-7xl text-sage-600 leading-[1.05]">
+                        Anagha <span class="font-serif text-xl sm:text-3xl text-charcoal/55 align-middle mx-0.5">&amp;</span> Alphy
+                    </h2>
+                </div>
+
+                <!-- Divider -->
+                <div class="flex items-center justify-center gap-2.5 my-3.5 sm:my-7 w-36 sm:w-52 mx-auto">
+                    <span class="h-[1px] flex-1 bg-gradient-to-r from-transparent to-sage-400"></span>
+                    <span class="w-1.5 h-1.5 rotate-45 border border-sage-500 bg-sage-100"></span>
+                    <span class="h-[1px] flex-1 bg-gradient-to-l from-transparent to-sage-400"></span>
+                </div>
+
+                <!-- Engagement Date -->
+                <div>
+                    <p class="text-[10px] sm:text-xs uppercase tracking-[0.28em] text-charcoal/65 mb-0.5">Monday</p>
+                    <p class="font-serif text-2xl sm:text-4xl font-semibold tracking-[0.22em] text-charcoal">
+                        28 . 12 . 2026
+                    </p>
+                </div>
+            </div>
+
+            <!-- Subtle Mobile Scroll Cue -->
+            <a href="#family-section" aria-label="Scroll to details" class="lg:hidden inline-flex flex-col items-center text-sage-500/80 pt-2">
+                <i data-lucide="chevron-down" class="w-5 h-5 animate-scroll-cue"></i>
+            </a>
+
+        </div>
+    </header>
+
+    <!-- ===================================================================== -->
+    <!-- 2. BRIDE & GROOM FAMILY DETAILS (COMPACT MOBILE CARD)                 -->
+    <!-- ===================================================================== -->
+    <section id="family-section" class="py-10 sm:py-20 px-4 sm:px-6 reveal">
+        <div class="max-w-3xl mx-auto">
+            <div class="bg-cream-50 rounded-2xl sm:rounded-3xl px-5 py-8 sm:p-14 text-center soft-double-frame relative overflow-hidden">
+
+                <!-- Top Accent -->
+                <div class="flex items-center justify-center gap-2.5 mb-5 w-28 mx-auto">
+                    <span class="h-[1px] flex-1 bg-sage-300"></span>
+                    <span class="w-1.5 h-1.5 rotate-45 bg-sage-500"></span>
+                    <span class="h-[1px] flex-1 bg-sage-300"></span>
+                </div>
+
+                <!-- BRIDE DETAILS -->
+                <div>
+                    <h3 class="font-serif text-[1.85rem] sm:text-5xl font-semibold text-charcoal leading-tight mb-1.5 sm:mb-2.5">
+                        Anagha Biju
+                    </h3>
+                    <p class="font-serif text-base sm:text-2xl text-charcoal/85 leading-snug">
+                        Daughter of <span class="font-semibold text-charcoal">Biju Varghese</span> <br class="sm:hidden"> &amp; <span class="font-semibold text-charcoal">Liji Varghese</span>
+                    </p>
+                    <p class="text-[11px] sm:text-sm uppercase tracking-[0.18em] text-sage-500 mt-1.5 font-medium leading-relaxed">
+                        Kuruttukulathil (H), Veliyambam (P.O), <br class="sm:hidden"> Pulpally, Wayanad
+                    </p>
+                </div>
+
+                <!-- ENGAGES PILL -->
+                <div class="my-6 sm:my-10 flex items-center justify-center gap-3">
+                    <div class="h-[1px] flex-1 max-w-[3.5rem] sm:max-w-[7rem] bg-gradient-to-r from-transparent to-sage-400"></div>
+                    <div class="px-5 py-1 sm:px-7 sm:py-2 rounded-full bg-sage-100 border border-sage-300">
+                        <span class="font-serif text-sm sm:text-2xl tracking-[0.24em] text-sage-600 font-semibold uppercase">
+                            ENGAGES
+                        </span>
+                    </div>
+                    <div class="h-[1px] flex-1 max-w-[3.5rem] sm:max-w-[7rem] bg-gradient-to-l from-transparent to-sage-400"></div>
+                </div>
+
+                <!-- GROOM DETAILS -->
+                <div>
+                    <h3 class="font-serif text-[1.85rem] sm:text-5xl font-semibold text-charcoal leading-tight mb-1.5 sm:mb-2.5">
+                        Alphy George
+                    </h3>
+                    <p class="font-serif text-base sm:text-2xl text-charcoal/85 leading-snug">
+                        Son of <span class="font-semibold text-charcoal">George Mani</span> <br class="sm:hidden"> &amp; <span class="font-semibold text-charcoal">Bindu George</span>
+                    </p>
+                    <p class="text-[11px] sm:text-sm uppercase tracking-[0.18em] text-sage-500 mt-1.5 font-medium leading-relaxed">
+                        Madathikunnel (H), Valachira, <br class="sm:hidden"> Kaduthuruthy P.O, Kottayam
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 3. OUR GALLERY (PEEK SWIPE CAROUSEL) + LIVE COUNTDOWN BELOW           -->
+    <!-- ===================================================================== -->
+    <section class="py-10 sm:py-20 bg-sage-100/55 border-y border-sage-200/80 reveal">
+        <div class="max-w-6xl mx-auto">
+
+            <!-- Gallery Heading -->
+            <div class="text-center mb-6 sm:mb-12 px-4">
+                <h2 class="font-serif text-[1.85rem] sm:text-5xl font-semibold tracking-[0.12em] text-charcoal uppercase">
+                    Our Gallery
+                </h2>
+                <div class="flex items-center justify-center gap-2.5 mt-2 w-28 mx-auto">
+                    <span class="h-[1px] flex-1 bg-sage-400"></span>
+                    <span class="w-1.5 h-1.5 rotate-45 bg-sage-500"></span>
+                    <span class="h-[1px] flex-1 bg-sage-400"></span>
+                </div>
+            </div>
+
+            <!-- Mobile Swipeable Snap-Carousel -->
+            <div id="gallery-track" class="flex md:grid md:grid-cols-3 gap-3.5 sm:gap-6 md:gap-8 overflow-x-auto md:overflow-visible snap-x snap-mandatory no-scrollbar px-[11vw] sm:px-10 md:px-6 pb-2">
+
+                <!-- GALLERY PHOTO 1 -->
+                <div class="gallery-slide shrink-0 w-[78vw] max-w-[310px] md:w-auto md:max-w-none snap-center bg-cream-50 p-2.5 sm:p-3 rounded-2xl shadow-sm border border-sage-200">
+                    <div class="aspect-[4/5] rounded-xl overflow-hidden bg-sage-100">
+                        <img src="gallery1.jpeg"
+                             onerror="this.onerror=null; this.src='https://placehold.co/600x750/EBF3EE/4A6B56?text=Gallery+1+(gallery1.jpg)';"
+                             alt="Couple Memory 1"
+                             class="w-full h-full object-cover">
+                    </div>
+                </div>
+
+                <!-- GALLERY PHOTO 2 -->
+                <div class="gallery-slide shrink-0 w-[78vw] max-w-[310px] md:w-auto md:max-w-none snap-center bg-cream-50 p-2.5 sm:p-3 rounded-2xl shadow-sm border border-sage-200 md:-translate-y-4">
+                    <div class="aspect-[4/5] rounded-xl overflow-hidden bg-sage-100">
+                        <img src="gallery2.jpeg"
+                             onerror="this.onerror=null; this.src='https://placehold.co/600x750/EBF3EE/4A6B56?text=Gallery+2+(gallery2.jpg)';"
+                             alt="Couple Memory 2"
+                             class="w-full h-full object-cover">
+                    </div>
+                </div>
+
+                <!-- GALLERY PHOTO 3 -->
+                <div class="gallery-slide shrink-0 w-[78vw] max-w-[310px] md:w-auto md:max-w-none snap-center bg-cream-50 p-2.5 sm:p-3 rounded-2xl shadow-sm border border-sage-200">
+                    <div class="aspect-[4/5] rounded-xl overflow-hidden bg-sage-100">
+                        <img src="gallery3.jpeg"
+                             onerror="this.onerror=null; this.src='https://placehold.co/600x750/EBF3EE/4A6B56?text=Gallery+3+(gallery3.jpg)';"
+                             alt="Couple Memory 3"
+                             class="w-full h-full object-cover">
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Mobile Swipe Dots -->
+            <div class="flex md:hidden items-center justify-center gap-2 mt-4" aria-hidden="true">
+                <button type="button" data-slide="0" aria-label="Photo 1" class="gallery-dot h-2 w-6 rounded-full bg-sage-600 transition-all duration-300"></button>
+                <button type="button" data-slide="1" aria-label="Photo 2" class="gallery-dot h-2 w-2 rounded-full bg-sage-300 transition-all duration-300"></button>
+                <button type="button" data-slide="2" aria-label="Photo 3" class="gallery-dot h-2 w-2 rounded-full bg-sage-300 transition-all duration-300"></button>
+            </div>
+
+            <!-- LIVE COUNTDOWN DIRECTLY UNDER OUR GALLERY -->
+            <div class="max-w-3xl mx-auto px-4 sm:px-6 mt-9 sm:mt-14 pt-8 sm:pt-12 border-t border-sage-200/80">
+                <div class="bg-cream-50 rounded-2xl sm:rounded-3xl px-4 py-6 sm:p-10 border border-sage-200 shadow-md shadow-sage-200/35 text-center">
+
+                    <p class="text-[10px] sm:text-xs uppercase tracking-[0.24em] text-sage-500 font-semibold mb-1">
+                        Counting Down To The Day
+                    </p>
+                    <h3 class="font-serif text-2xl sm:text-4xl font-semibold tracking-[0.12em] text-charcoal uppercase mb-4 sm:mb-7">
+                        Countdown
+                    </h3>
+
+                    <!-- 4-Column Horizontal Strip -->
+                    <div class="grid grid-cols-4 gap-2 sm:gap-4 max-w-xl mx-auto">
+                        <div class="bg-sage-100/90 rounded-xl sm:rounded-2xl py-3 sm:py-5 px-1 border border-sage-200">
+                            <span id="cd-days" class="block font-serif text-2xl xs:text-3xl sm:text-5xl font-bold text-sage-600 leading-none tabular-nums">00</span>
+                            <span class="block text-[9px] sm:text-xs uppercase tracking-[0.15em] sm:tracking-[0.2em] text-charcoal/75 mt-1.5 font-medium">Days</span>
+                        </div>
+                        <div class="bg-sage-100/90 rounded-xl sm:rounded-2xl py-3 sm:py-5 px-1 border border-sage-200">
+                            <span id="cd-hours" class="block font-serif text-2xl xs:text-3xl sm:text-5xl font-bold text-sage-600 leading-none tabular-nums">00</span>
+                            <span class="block text-[9px] sm:text-xs uppercase tracking-[0.15em] sm:tracking-[0.2em] text-charcoal/75 mt-1.5 font-medium">Hours</span>
+                        </div>
+                        <div class="bg-sage-100/90 rounded-xl sm:rounded-2xl py-3 sm:py-5 px-1 border border-sage-200">
+                            <span id="cd-mins" class="block font-serif text-2xl xs:text-3xl sm:text-5xl font-bold text-sage-600 leading-none tabular-nums">00</span>
+                            <span class="block text-[9px] sm:text-xs uppercase tracking-[0.15em] sm:tracking-[0.2em] text-charcoal/75 mt-1.5 font-medium">Mins</span>
+                        </div>
+                        <div class="bg-sage-100/90 rounded-xl sm:rounded-2xl py-3 sm:py-5 px-1 border border-sage-200">
+                            <span id="cd-secs" class="block font-serif text-2xl xs:text-3xl sm:text-5xl font-bold text-sage-600 leading-none tabular-nums">00</span>
+                            <span class="block text-[9px] sm:text-xs uppercase tracking-[0.15em] sm:tracking-[0.2em] text-charcoal/75 mt-1.5 font-medium">Secs</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 4. EVENT DETAILS & THUMB-FRIENDLY ACTIONS (GOOGLE MAPS)               -->
+    <!-- ===================================================================== -->
+    <section class="py-10 sm:py-20 px-4 sm:px-6 reveal">
+        <div class="max-w-3xl mx-auto">
+
+            <div class="text-center mb-6 sm:mb-12">
+                <h2 class="font-serif text-[1.85rem] sm:text-5xl font-semibold tracking-[0.12em] text-charcoal uppercase">
+                    Event Details
+                </h2>
+                <div class="flex items-center justify-center gap-2.5 mt-2 w-28 mx-auto">
+                    <span class="h-[1px] flex-1 bg-sage-400"></span>
+                    <span class="w-1.5 h-1.5 rotate-45 bg-sage-500"></span>
+                    <span class="h-[1px] flex-1 bg-sage-400"></span>
+                </div>
+            </div>
+
+            <div class="bg-cream-50 rounded-2xl sm:rounded-3xl p-5 sm:p-10 border border-sage-200 shadow-md shadow-sage-200/35">
+
+                <div class="grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-sage-200">
+
+                    <!-- VENUE -->
+                    <div class="flex md:flex-col items-center md:text-center gap-3.5 pb-4 md:pb-0 md:px-4">
+                        <div class="w-11 h-11 shrink-0 rounded-xl bg-sage-100 text-sage-600 flex items-center justify-center border border-sage-200/70">
+                            <i data-lucide="map-pin" class="w-5 h-5"></i>
+                        </div>
+                        <div class="text-left md:text-center">
+                            <p class="text-[10px] uppercase tracking-[0.22em] text-sage-500 font-semibold">Venue</p>
+                            <h3 class="font-serif text-lg sm:text-2xl font-semibold text-charcoal leading-snug">St. George Jacobite Simhasana Cathedral</h3>
+                            <p class="text-xs text-charcoal/70">Venue Location</p>
+                        </div>
+                    </div>
+
+                    <!-- DATE -->
+                    <div class="flex md:flex-col items-center md:text-center gap-3.5 py-4 md:py-0 md:px-4">
+                        <div class="w-11 h-11 shrink-0 rounded-xl bg-sage-100 text-sage-600 flex items-center justify-center border border-sage-200/70">
+                            <i data-lucide="calendar" class="w-5 h-5"></i>
+                        </div>
+                        <div class="text-left md:text-center">
+                            <p class="text-[10px] uppercase tracking-[0.22em] text-sage-500 font-semibold">Date</p>
+                            <h3 class="font-serif text-lg sm:text-2xl font-semibold text-charcoal leading-snug">Monday, December 28, 2026</h3>
+                            <p class="text-xs text-charcoal/70">Save The Date</p>
+                        </div>
+                    </div>
+
+                    <!-- TIME -->
+                    <div class="flex md:flex-col items-center md:text-center gap-3.5 pt-4 md:pt-0 md:px-4">
+                        <div class="w-11 h-11 shrink-0 rounded-xl bg-sage-100 text-sage-600 flex items-center justify-center border border-sage-200/70">
+                            <i data-lucide="clock" class="w-5 h-5"></i>
+                        </div>
+                        <div class="text-left md:text-center">
+                            <p class="text-[10px] uppercase tracking-[0.22em] text-sage-500 font-semibold">Time</p>
+                            <h3 class="font-serif text-lg sm:text-2xl font-semibold text-charcoal leading-snug">12:00 PM IST</h3>
+                            <p class="text-xs text-charcoal/70">Function Time</p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Thumb-Zone Action Button -->
+                <div class="mt-6 pt-6 border-t border-sage-200/80 flex flex-col sm:flex-row items-center justify-center gap-3">
+                    <a href="https://maps.app.goo.gl/bjZD6cDGHRjBp8169?g_st=aw"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="w-full sm:w-auto min-h-[52px] inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-xl sm:rounded-full bg-sage-600 hover:bg-sage-500 active:scale-[0.98] text-white text-xs uppercase tracking-[0.18em] font-semibold shadow-md shadow-sage-300/60 transition-all">
+                        <i data-lucide="navigation" class="w-4 h-4"></i>
+                        <span>Open in Google Maps</span>
+                    </a>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 5. MINIMALIST FOOTER                                                  -->
+    <!-- ===================================================================== -->
+    <footer class="py-8 px-4 text-center bg-cream-50 border-t border-sage-200">
+        <p class="font-script text-4xl text-sage-600 mb-0.5">Anagha &amp; Alphy</p>
+        <p class="text-[11px] uppercase tracking-[0.25em] text-charcoal/65">28 . 12 . 2026</p>
+    </footer>
+
+    <!-- ===================================================================== -->
+    <!-- JAVASCRIPT: COUNTDOWN, SWIPE GALLERY & SCROLL REVEAL                  -->
+    <!-- ===================================================================== -->
+    <script>
+        lucide.createIcons();
+
+        // 1. Live Countdown Timer
+        const targetEngagementDate = new Date("December 28, 2026 12:00:00").getTime();
+
+        function updateCountdown() {
+            const now = new Date().getTime();
+            const distance = targetEngagementDate - now;
+
+            if (distance < 0) {
+                document.getElementById("cd-days").innerText = "00";
+                document.getElementById("cd-hours").innerText = "00";
+                document.getElementById("cd-mins").innerText = "00";
+                document.getElementById("cd-secs").innerText = "00";
+                return;
+            }
+
+            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+            document.getElementById("cd-days").innerText = String(days).padStart(2, '0');
+            document.getElementById("cd-hours").innerText = String(hours).padStart(2, '0');
+            document.getElementById("cd-mins").innerText = String(minutes).padStart(2, '0');
+            document.getElementById("cd-secs").innerText = String(seconds).padStart(2, '0');
+        }
+
+        setInterval(updateCountdown, 1000);
+        updateCountdown();
+
+        // 2. Mobile Gallery Snap-Carousel Indicator Dots
+        const galleryTrack = document.getElementById('gallery-track');
+        const gallerySlides = document.querySelectorAll('.gallery-slide');
+        const galleryDots = document.querySelectorAll('.gallery-dot');
+
+        if (galleryTrack && gallerySlides.length && galleryDots.length) {
+            const updateActiveDot = () => {
+                const trackCenter = galleryTrack.scrollLeft + galleryTrack.offsetWidth / 2;
+                let closestIndex = 0;
+                let minDistance = Infinity;
+
+                gallerySlides.forEach((slide, idx) => {
+                    const slideCenter = slide.offsetLeft + slide.offsetWidth / 2;
+                    const dist = Math.abs(trackCenter - slideCenter);
+                    if (dist < minDistance) {
+                        minDistance = dist;
+                        closestIndex = idx;
+                    }
+                });
+
+                galleryDots.forEach((dot, idx) => {
+                    if (idx === closestIndex) {
+                        dot.classList.remove('w-2', 'bg-sage-300');
+                        dot.classList.add('w-6', 'bg-sage-600');
+                    } else {
+                        dot.classList.remove('w-6', 'bg-sage-600');
+                        dot.classList.add('w-2', 'bg-sage-300');
+                    }
+                });
+            };
+
+            galleryTrack.addEventListener('scroll', updateActiveDot, { passive: true });
+
+            galleryDots.forEach((dot) => {
+                dot.addEventListener('click', () => {
+                    const idx = Number(dot.getAttribute('data-slide'));
+                    const targetSlide = gallerySlides[idx];
+                    if (targetSlide) {
+                        galleryTrack.scrollTo({
+                            left: targetSlide.offsetLeft - (galleryTrack.offsetWidth - targetSlide.offsetWidth) / 2,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+        }
+
+        // 3. Scroll Reveal Observer
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, { threshold: 0.08 });
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>
